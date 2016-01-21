@@ -6,12 +6,12 @@ You'll need to add this in your `package.json`
 
 ```js
 "providedServices": {
-    "intentions": {
-      "versions": {
-        "1.0.0": "provideIntentions"
-      }
+  "intentions": {
+    "versions": {
+      "1.0.0": "provideIntentions"
     }
   }
+}
 ```
 
 and you should return a provider object from `provideIntentions` function of your package
