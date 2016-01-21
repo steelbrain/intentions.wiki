@@ -18,6 +18,8 @@ and you should return a provider object from `provideIntentions` function of you
 
 __Note:__ You can return more than one providers at once by wrapping them in an array
 
+__Note:__ Supported icons are [octicons](https://octicons.github.com/)
+
 ```js
 module.exports = {
   activate: function() {
