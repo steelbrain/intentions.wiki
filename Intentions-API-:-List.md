@@ -58,4 +58,4 @@ module.exports = {
 ```
 
 The above provider produces these items in intentions list
-![screenshot from 2016-01-21 22-25-17](https://cloud.githubusercontent.com/assets/4278113/12488546/e73809ba-c08d-11e5-8038-dd222f3a815d.png)
+![Screenshot](https://cloud.githubusercontent.com/assets/4278113/12488546/e73809ba-c08d-11e5-8038-dd222f3a815d.png)
