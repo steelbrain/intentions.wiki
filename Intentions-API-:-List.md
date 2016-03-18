@@ -44,7 +44,7 @@ module.exports = {
           },
           {
             priority: 200,
-            icon: 'hammer',
+            icon: 'tools',
             title: 'Fix linter issue',
             selected: function() {
               console.log('You chose to fix linter issue')
